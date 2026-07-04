@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOCK -->
+<div id="lockScreen" class="card">
+  <h2>🔒 Enter PIN</h2>
+  <input type="password" id="lockPass">
+  <button onclick="unlock()">Unlock</button>
+</div>
+
+<!-- APP -->
+<div id="mainApp" style="display:none;">
+  <div class="card">
+    <h2>Secure Notes</h2>
+    <textarea id="note" placeholder="Write note..."></textarea>
+    <button onclick="saveNote()">Save</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div class="card">
+    <h3>Your Notes</h3>
+    <ul id="list"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html> 
